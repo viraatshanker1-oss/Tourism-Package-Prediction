@@ -1,0 +1,8 @@
+
+data/Xtrain.csv
+data/Xtest.csv
+data/ytrain.csv
+data/ytest.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
